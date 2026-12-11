@@ -1,0 +1,10 @@
+name = "handover"
+version = "0.1.0"
+defaultTargets = ["handover"]
+
+[[lean_lib]]
+name = "Handover"
+
+[[lean_exe]]
+name = "handover"
+root = "Main"
